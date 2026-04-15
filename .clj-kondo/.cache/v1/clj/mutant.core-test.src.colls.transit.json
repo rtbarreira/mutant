@@ -1,0 +1,1 @@
+["^ ","~$all?",["^ ","~:row",3,"~:col",1,"~:fixed-arities",["~#set",[1]],"~:name","^0","~:ns","~$mutant.core-test.src.colls","~:top-ns","^7","~:type","~:fn"],"~:filename","/Users/raissa.barreira/Downloads/mutant-master/test/mutant/core_test/src/colls.clj"]
